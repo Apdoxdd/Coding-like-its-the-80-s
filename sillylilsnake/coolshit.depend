@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1770833800 source:d:\coolshit\coolshit\main.cpp
+	<iostream>
+	<vector>
+	<cmath>
+	<thread>
+	<chrono>
+	<windows.h>
+	<deque>
+	<bits/stdc++.h>
+	<random>
+	<string>
+	<fstream>
+
